@@ -22,4 +22,4 @@ This project is licensed under the Hardware License Agreement. See the [LICENSE]
 
 ##Support
 
-For any support to the project, bitcoin donations: bc1qqpe79vjsxh8c2g2g8l78jkrpsf6du0lnlak40q
+For any support to the project, voluntary coffee donations in BTC: https://babayagga-bite.github.io/cafe-hacker-donativos/
